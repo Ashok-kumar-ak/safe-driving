@@ -1,0 +1,6 @@
+{
+  "name": "Car Driving Instruction App",
+  "description": "An interactive, visual learning application tailored for beginner car drivers to master critical driving skills, cockpit controls, and safety theories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
